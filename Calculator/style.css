@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+html,
+body {
+    min-height: 100%;
+}
+body {
+    background: radial-gradient(circle at top, #4723c3 0%, #120a2f 45%, #050812 100%);
+    color: #fff;
+}
+.body {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+.calculator {
+    width: min(420px, 100%);
+    background: rgba(18, 8, 45, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    border-radius: 32px;
+    padding: 28px;
+    display: grid;
+    gap: 18px;
+}
+.calculator > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: space-between;
+}
+input {
+    width: 100%;
+    min-height: 88px;
+    padding: 24px 22px;
+    border: none;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.06);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05), 0 18px 35px rgba(0, 0, 0, 0.18);
+    font-size: clamp(2rem, 4vw, 3rem);
+    text-align: right;
+    color: #f7f7ff;
+    letter-spacing: 0.02em;
+    cursor: default;
+}
+input::placeholder {
+    color: rgba(247, 247, 255, 0.55);
+}
+input:focus {
+    outline: none;
+}
+button {
+    flex: 1 1 64px;
+    min-width: 64px;
+    height: 64px;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    box-shadow: 0 18px 28px rgba(0, 0, 0, 0.18);
+    cursor: pointer;
+    transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+}
+button:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.12);
+}
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.2);
+}
+.operator {
+    background: rgba(94, 203, 255, 0.14);
+    color: #a7f1ff;
+}
+.operator:hover {
+    background: rgba(94, 203, 255, 0.22);
+}
+.equalbtn {
+    background: linear-gradient(135deg, #ffb347, #ffcc33);
+    color: #1a1000;
+    box-shadow: 0 18px 28px rgba(255, 155, 0, 0.25);
+}
+.equalbtn:hover {
+    background: linear-gradient(135deg, #ffcf66, #ffe680);
+}
+@media (max-width: 420px) {
+    .calculator {
+        padding: 20px;
+    }
+    button {
+        height: 64px;
+    }
+    input {
+        min-height: 80px;
+        padding: 20px 18px;
+        font-size: 2.4rem;
+    }
+}
+@media (max-width: 340px) {
+    .calculator {
+        gap: 12px;
+    }
+    button {
+        flex: 1 1 52px;
+        min-width: 52px;
+        height: 52px;
+        font-size: 1rem;
+    }
+    input {
+        min-height: 72px;
+        font-size: 2rem;
+    }
+}
